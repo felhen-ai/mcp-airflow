@@ -53,9 +53,7 @@ uvx ruff check src/ tests/
 uvx ruff format --check src/ tests/
 ```
 
-`pyproject.toml` is the single source of truth for the package version. The
-legacy `VERSION` file no longer exists. Until GitHub issue #9 is implemented,
-do not enable the stale `.githooks/pre-push` hook described in older clones.
+`pyproject.toml` is the single source of truth for the package version. The legacy `VERSION` file no longer exists. Until GitHub issue #9 is implemented, do not enable the `.githooks/pre-push` hook: it is still in the checkout and enforces a bump of the removed `VERSION` file.
 
 ## Verification
 
